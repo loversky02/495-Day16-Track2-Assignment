@@ -1,0 +1,23 @@
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Terraform local state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local editor/agent settings
+.claude/
+**/.claude/settings.local.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
